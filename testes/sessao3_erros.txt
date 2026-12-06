@@ -1,0 +1,54 @@
+abc
+99
+5
+6
+9
+7
+3
+2
+1
+-5
+abc
+7
+Radio portatil
+Radio
+PAT-0007
+8
+7
+8
+7
+4
+Davi
+2023009
+radio
+Nivel 2
+32/13/2026
+
+4
+Davi
+2023009
+RADIO
+Nivel 2
+
+6
+4
+Davi
+2023009
+Radio
+Nivel 2
+
+4
+Eva
+2023010
+Radio
+Nivel 2
+
+6
+1
+5
+6
+3
+10
+12
+0
+n
